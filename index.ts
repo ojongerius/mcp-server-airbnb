@@ -340,7 +340,9 @@ async function handleAirbnbSearch(params: any) {
       },
     },
     avgRatingA11yLabel: true,
-    listingParamOverrides: true,
+    // Note: listingParamOverrides intentionally excluded - it contains Airbnb's
+    // "alternative suggested dates" when listings aren't available for requested dates,
+    // which would show misleading checkin/checkout dates in results
     structuredDisplayPrice: {
       primaryLine: {
         accessibilityLabel: true,
